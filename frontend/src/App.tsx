@@ -306,9 +306,25 @@ function App() {
         )}
       </AnimatePresence>
 
-      <footer style={{ marginTop: '80px', color: 'var(--text-dim)', fontSize: '0.8rem' }}>
-        Built with ❤️ on Hoodi L1 • Powered by Hardhat 3
-      </footer>
+      <div style={{ textAlign: 'center', marginTop: '40px' }}>
+  <button
+    style={{
+      padding: '12px 25px',
+      backgroundColor: '#2563eb',
+      color: 'white',
+      border: 'none',
+      borderRadius: '8px',
+      cursor: 'pointer',
+      fontSize: '16px'
+    }}
+  >
+    Dashboard
+  </button>
+</div>
+
+<footer style={{ marginTop: '80px', color: 'var(--text-dim)', fontSize: '0.8rem' }}>
+  Built with ❤️ on Hoodi L1 • Powered by Hardhat 3
+</footer>
     </div>
   );
 }
